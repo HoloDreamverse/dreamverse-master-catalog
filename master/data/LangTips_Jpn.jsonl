@@ -1,3 +1,4 @@
+{"id":"la-instant_tips-live_tower-quest-unlock-title","data":{"id":"la-instant_tips-live_tower-quest-unlock-title","text":"エリアクエスト解放"}}
 {"id":"la-tips-achievement-title","data":{"id":"la-tips-achievement-title","text":"アチーブメント"}}
 {"id":"la-tips-card-upgrade-potential-title","data":{"id":"la-tips-card-upgrade-potential-title","text":"メンバー特訓"}}
 {"id":"la-tips-character-quest-title","data":{"id":"la-tips-character-quest-title","text":"ホロメンクエスト"}}
@@ -25,6 +26,7 @@
 {"id":"la-tips-game_screen-jump-rope-multi-title","data":{"id":"la-tips-game_screen-jump-rope-multi-title","text":"ホッピン・ロープ"}}
 {"id":"la-tips-game_screen-jump-rope-top-title","data":{"id":"la-tips-game_screen-jump-rope-top-title","text":"ホッピン・ロープ"}}
 {"id":"la-tips-game_screen-live_deck_edit-title","data":{"id":"la-tips-game_screen-live_deck_edit-title","text":"ユニット編成"}}
+{"id":"la-tips-game_screen-live_tower-title","data":{"id":"la-tips-game_screen-live_tower-title","text":"チャレンジライブ"}}
 {"id":"la-tips-game_screen-membership_top-title","data":{"id":"la-tips-game_screen-membership_top-title","text":"メンバーシップ"}}
 {"id":"la-tips-game_screen-mission_pass_top-title","data":{"id":"la-tips-game_screen-mission_pass_top-title","text":"ミッションパス"}}
 {"id":"la-tips-game_screen-multi_mini_game_top-title","data":{"id":"la-tips-game_screen-multi_mini_game_top-title","text":"マルチミニゲーム"}}
@@ -40,6 +42,7 @@
 {"id":"la-tips-game_screen-park_poster_booth-title","data":{"id":"la-tips-game_screen-park_poster_booth-title","text":"メモリー"}}
 {"id":"la-tips-game_screen-park_quest_info-title","data":{"id":"la-tips-game_screen-park_quest_info-title","text":"クエスト"}}
 {"id":"la-tips-game_screen-score_ranking-title","data":{"id":"la-tips-game_screen-score_ranking-title","text":"スコアランキング"}}
+{"id":"la-tips-game_screen-shogi","data":{"id":"la-tips-game_screen-shogi","text":"ぷかぷかファイト"}}
 {"id":"la-tips-game_screen-shop_top-title","data":{"id":"la-tips-game_screen-shop_top-title","text":"ショップ"}}
 {"id":"la-tips-game_screen-skill_tree-title","data":{"id":"la-tips-game_screen-skill_tree-title","text":"ホロメンボード"}}
 {"id":"la-tips-game_screen-splash_ball","data":{"id":"la-tips-game_screen-splash_ball","text":"スプラッシュボール"}}
@@ -123,8 +126,10 @@
 {"id":"la-tips-instant_tips-present-facerock-2-title","data":{"id":"la-tips-instant_tips-present-facerock-2-title","text":"0期生からのプレゼント"}}
 {"id":"la-tips-instant_tips-present-prison-2-title","data":{"id":"la-tips-instant_tips-present-prison-2-title","text":"Adventからのプレゼント"}}
 {"id":"la-tips-instant_tips-random_reward-livehouse-2-title","data":{"id":"la-tips-instant_tips-random_reward-livehouse-2-title","text":"ホロメンの隠しトレジャー グレードアップ"}}
+{"id":"la-tips-instant_tips-skill_tree-upgrade-1","data":{"id":"la-tips-instant_tips-skill_tree-upgrade-1","text":"リーダータイプのマス追加"}}
 {"id":"la-tips-jump-rope-title","data":{"id":"la-tips-jump-rope-title","text":"ホッピン・ロープ"}}
 {"id":"la-tips-live-title","data":{"id":"la-tips-live-title","text":"ユニット"}}
+{"id":"la-tips-live_tower-title","data":{"id":"la-tips-live_tower-title","text":"チャレンジライブ"}}
 {"id":"la-tips-lottery-area02-scratch-title","data":{"id":"la-tips-lottery-area02-scratch-title","text":"ロトリー・ちゃまちゃマックス"}}
 {"id":"la-tips-mission-pass-title","data":{"id":"la-tips-mission-pass-title","text":"ミッションパス"}}
 {"id":"la-tips-multi-game-title","data":{"id":"la-tips-multi-game-title","text":"マルチプレイ"}}
@@ -155,6 +160,21 @@
 {"id":"la-tips-random_symbol-title","data":{"id":"la-tips-random_symbol-title","text":"ホロメンの隠しトレジャー"}}
 {"id":"la-tips-retracable-gacha-title","data":{"id":"la-tips-retracable-gacha-title","text":"引き直しガチャ"}}
 {"id":"la-tips-rhythm-game-title","data":{"id":"la-tips-rhythm-game-title","text":"ライブ"}}
+{"id":"la-tips-shogi","data":{"id":"la-tips-shogi","text":"ぷかぷかファイト"}}
+{"id":"la-tips-shogi-quest","data":{"id":"la-tips-shogi-quest","text":"ぷかぷかファイト"}}
+{"id":"la-tips-shogi-stage-catch-end","data":{"id":"la-tips-shogi-stage-catch-end","text":"ぷかぷかファイト"}}
+{"id":"la-tips-shogi-stage-catch-start","data":{"id":"la-tips-shogi-stage-catch-start","text":"ぷかぷかファイト"}}
+{"id":"la-tips-shogi-stage-nakama-end","data":{"id":"la-tips-shogi-stage-nakama-end","text":"ぷかぷかファイト"}}
+{"id":"la-tips-shogi-stage-nakama-start","data":{"id":"la-tips-shogi-stage-nakama-start","text":"ぷかぷかファイト"}}
+{"id":"la-tips-shogi-stage-naru-end","data":{"id":"la-tips-shogi-stage-naru-end","text":"ぷかぷかファイト"}}
+{"id":"la-tips-shogi-stage-naru-start","data":{"id":"la-tips-shogi-stage-naru-start","text":"ぷかぷかファイト"}}
+{"id":"la-tips-shogi-stage-try-end","data":{"id":"la-tips-shogi-stage-try-end","text":"ぷかぷかファイト"}}
+{"id":"la-tips-shogi-stage-try-start","data":{"id":"la-tips-shogi-stage-try-start","text":"ぷかぷかファイト"}}
+{"id":"la-tips-shogi-stage1-hint","data":{"id":"la-tips-shogi-stage1-hint","text":"ヒント"}}
+{"id":"la-tips-shogi-stage2-hint","data":{"id":"la-tips-shogi-stage2-hint","text":"ヒント"}}
+{"id":"la-tips-shogi-stage3-hint","data":{"id":"la-tips-shogi-stage3-hint","text":"ヒント"}}
+{"id":"la-tips-shogi-stage4-hint","data":{"id":"la-tips-shogi-stage4-hint","text":"ヒント"}}
+{"id":"la-tips-shogi-stage5-hint","data":{"id":"la-tips-shogi-stage5-hint","text":"ヒント"}}
 {"id":"la-tips-skill-tree-title","data":{"id":"la-tips-skill-tree-title","text":"ホロメンボード"}}
 {"id":"la-tips-splash_ball","data":{"id":"la-tips-splash_ball","text":"スプラッシュボール"}}
 {"id":"la-tips-splash_ball-quest","data":{"id":"la-tips-splash_ball-quest","text":"スプラッシュボール"}}

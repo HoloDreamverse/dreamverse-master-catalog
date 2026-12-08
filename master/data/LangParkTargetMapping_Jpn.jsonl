@@ -41,8 +41,11 @@
 {"id":"la-perm-a03-islandsmall4-title","data":{"id":"la-perm-a03-islandsmall4-title"}}
 {"id":"la-perm-a03-livestage-title","data":{"id":"la-perm-a03-livestage-title","text":"ライブ"}}
 {"id":"la-perm-a03-resortshop-title","data":{"id":"la-perm-a03-resortshop-title","text":"一条VIPラウンジ"}}
-{"id":"la-perm-a03-stadium-title","data":{"id":"la-perm-a03-stadium-title","text":"スプラッシュボール"}}
+{"id":"la-perm-a03-stadium-title","data":{"id":"la-perm-a03-stadium-title","text":"スプラッシュスタジアム"}}
 {"id":"la-perm-a03-station-title","data":{"id":"la-perm-a03-station-title","text":"ホロワーク"}}
 {"id":"la-perm-a03-watergun-title","data":{"id":"la-perm-a03-watergun-title","text":"水でっぽうショップ"}}
 {"id":"la-target_map-a01-chase","data":{"id":"la-target_map-a01-chase","text":"くらやみチェイス"}}
+{"id":"la-target_map-a03-shogi","data":{"id":"la-target_map-a03-shogi","text":"ぷかぷかファイト"}}
 {"id":"la-target_map-area-a01-29-1-2","data":{"id":"la-target_map-area-a01-29-1-2","text":"くらやみチェイス"}}
+{"id":"la-target_map-area-a01-30-1-2","data":{"id":"la-target_map-area-a01-30-1-2","text":"チャレンジライブ"}}
+{"id":"la-target_map-area-a03-20-1-2","data":{"id":"la-target_map-area-a03-20-1-2","text":"ぷかぷかファイト"}}

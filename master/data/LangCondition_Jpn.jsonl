@@ -1,5 +1,7 @@
+{"id":"la-cd-absolute_park_fishing_fish_unique_count_99","data":{"id":"la-cd-absolute_park_fishing_fish_unique_count_99","text":"解放条件：魚を99種類釣る"}}
 {"id":"la-cd-cook-unlock_normal-description","data":{"id":"la-cd-cook-unlock_normal-description","text":"そろえてクッキングでEASYモードをクリアすると解放されます"}}
 {"id":"la-cd-cook-unlock_score_attack-description","data":{"id":"la-cd-cook-unlock_score_attack-description","text":"NORMALモード&エリアクエスト｢お散歩&ご飯でリフレッシュ♪｣をクリアすると解放できます"}}
+{"id":"la-cd-event-exchange_booth_fixed_item-item-mini_game_fishing_coin","data":{"id":"la-cd-event-exchange_booth_fixed_item-item-mini_game_fishing_coin","text":"解放条件：メインクエスト3章クリア"}}
 {"id":"la-cd-exchange_booth-facility-a01-exchangebooth-facility_item-unlock","data":{"id":"la-cd-exchange_booth-facility-a01-exchangebooth-facility_item-unlock","text":"10月以降毎月リセット"}}
 {"id":"la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup","data":{"id":"la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup","text":"メインクエスト｢爆走！メガサーキット！｣をクリアすると解放できます"}}
 {"id":"la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup-description","data":{"id":"la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup-description","text":"メインクエスト｢爆走！メガサーキット！｣をクリアすると解放できます"}}
@@ -26,6 +28,7 @@
 {"id":"la-cd-park_fishing_rod-03","data":{"id":"la-cd-park_fishing_rod-03","text":"解放条件：魚を20種類釣る"}}
 {"id":"la-cd-park_fishing_rod-04","data":{"id":"la-cd-park_fishing_rod-04","text":"解放条件：魚を50種類釣る"}}
 {"id":"la-cd-perm-a01-chase","data":{"id":"la-cd-perm-a01-chase","text":"くらやみチェイス"}}
+{"id":"la-cd-perm-a03-shogi","data":{"id":"la-cd-perm-a03-shogi","text":"ぷかぷかファイト"}}
 {"id":"la-cd-player_level-10","data":{"id":"la-cd-player_level-10","text":"ドリームランク10以上"}}
 {"id":"la-cd-player_level-15","data":{"id":"la-cd-player_level-15","text":"ドリームランク15以上"}}
 {"id":"la-cd-player_level-20","data":{"id":"la-cd-player_level-20","text":"ドリームランク20以上"}}
@@ -54,12 +57,16 @@
 {"id":"la-cd-quest-area-a01-28-unlock-description","data":{"id":"la-cd-quest-area-a01-28-unlock-description","text":"クエストやライブをプレイしよう"}}
 {"id":"la-cd-quest-area-a01-29","data":{"id":"la-cd-quest-area-a01-29","text":"ハーモニーガーデンのメインクエストEP24をクリアで解放"}}
 {"id":"la-cd-quest-area-a01-29-description","data":{"id":"la-cd-quest-area-a01-29-description","text":"ハーモニーガーデンのメインクエストEP24をクリアで解放できます"}}
+{"id":"la-cd-quest-area-a01-30","data":{"id":"la-cd-quest-area-a01-30","text":"エリアクエスト｢夢のステージへ！ミッション開始｣を進めると解放"}}
+{"id":"la-cd-quest-area-a01-30-description","data":{"id":"la-cd-quest-area-a01-30-description","text":"エリアクエスト｢夢のステージへ！ミッション開始｣を進めると解放できます"}}
 {"id":"la-cd-quest-area-a02-08-unlock","data":{"id":"la-cd-quest-area-a02-08-unlock","text":"指定クエストをクリアしよう"}}
 {"id":"la-cd-quest-area-a02-08-unlock-description","data":{"id":"la-cd-quest-area-a02-08-unlock-description","text":"エリアクエスト｢スペシャルな2人｣をクリアすると解放できます"}}
 {"id":"la-cd-quest-area-a02-10-unlock","data":{"id":"la-cd-quest-area-a02-10-unlock","text":"ドリームランク34で解放できます"}}
 {"id":"la-cd-quest-area-a02-10-unlock-description","data":{"id":"la-cd-quest-area-a02-10-unlock-description","text":"クエストやライブをプレイしよう"}}
 {"id":"la-cd-quest-area-a02-16-unlock","data":{"id":"la-cd-quest-area-a02-16-unlock","text":"ドリームランク35で解放できます"}}
 {"id":"la-cd-quest-area-a02-16-unlock-description","data":{"id":"la-cd-quest-area-a02-16-unlock-description","text":"クエストやライブをプレイしよう"}}
+{"id":"la-cd-quest-area-a03-20","data":{"id":"la-cd-quest-area-a03-20","text":"ソーダポップラグーンのメインクエストEP15をクリアで解放"}}
+{"id":"la-cd-quest-area-a03-20-description","data":{"id":"la-cd-quest-area-a03-20-description","text":"ソーダポップラグーンのメインクエストEP15をクリアで解放できます"}}
 {"id":"la-cd-quest-main-w1-01-03-unlock","data":{"id":"la-cd-quest-main-w1-01-03-unlock","text":"ホロメンクエストをクリアしよう"}}
 {"id":"la-cd-quest-main-w1-01-06-unlock","data":{"id":"la-cd-quest-main-w1-01-06-unlock","text":"指定クエストをクリアしよう"}}
 {"id":"la-cd-quest-main-w1-01-12-unlock","data":{"id":"la-cd-quest-main-w1-01-12-unlock","text":"ドリームランクを12にしよう"}}

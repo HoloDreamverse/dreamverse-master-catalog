@@ -83,6 +83,8 @@
 {"id":"la-quest-area-a01-28-1-3","data":{"id":"la-quest-area-a01-28-1-3","text":"新商品の案出しはうまくいった？ねぽらぼマートで伊那尓栖&キアラに聞いてみよう"}}
 {"id":"la-quest-area-a01-29-1-1","data":{"id":"la-quest-area-a01-29-1-1","text":"holoXが何やら怪しい動きをしている。様子を見に行ってみよう！"}}
 {"id":"la-quest-area-a01-29-1-2","data":{"id":"la-quest-area-a01-29-1-2","text":"くらやみチェイス開始！闇夜の戦いが始まる！"}}
+{"id":"la-quest-area-a01-30-1-1","data":{"id":"la-quest-area-a01-30-1-1","text":"ハーモニーガーデンのステージに向かって、{character}に話しかけよう！"}}
+{"id":"la-quest-area-a01-30-1-2","data":{"id":"la-quest-area-a01-30-1-2","text":"グランドオープンライブに向けて特訓開始！準備ができたら、{character}と話そう！"}}
 {"id":"la-quest-area-a02-01-1-1","data":{"id":"la-quest-area-a02-01-1-1","text":"考えごと？{character}の話を聞いてみよう"}}
 {"id":"la-quest-area-a02-01-1-2","data":{"id":"la-quest-area-a02-01-1-2","text":"一曲入魂！ライブで25種類の楽曲をプレイしよう"}}
 {"id":"la-quest-area-a02-01-1-3","data":{"id":"la-quest-area-a02-01-1-3","text":"演出案がたくさん出た！ロビーにいる{character}に話しかけよう"}}
@@ -185,6 +187,8 @@
 {"id":"la-quest-area-a03-18-1-2","data":{"id":"la-quest-area-a03-18-1-2","text":"素敵な特等席へ！{character}と一緒にプリンセスマリン号をグレードアップしよう"}}
 {"id":"la-quest-area-a03-19-1-1","data":{"id":"la-quest-area-a03-19-1-1","text":"絶品ドリンクで彩りを。プリンセスマリン号の{character}と合流しよう"}}
 {"id":"la-quest-area-a03-19-1-2","data":{"id":"la-quest-area-a03-19-1-2","text":"洋上の特等席をさらに豪華に！{character}とプリンセスマリン号を強化しよう"}}
+{"id":"la-quest-area-a03-20-1-1","data":{"id":"la-quest-area-a03-20-1-1","text":"スプラッシュスタジアムにホロメンが集まっている。様子を見に行こう！"}}
+{"id":"la-quest-area-a03-20-1-2","data":{"id":"la-quest-area-a03-20-1-2","text":"ぷかぷかファイト開始！びしょ濡れクイーンの座は誰の手に！？"}}
 {"id":"la-quest-chr-00001-1-1","data":{"id":"la-quest-chr-00001-1-1","text":"ライブステージに行こう"}}
 {"id":"la-quest-chr-00001-1-2","data":{"id":"la-quest-chr-00001-1-2","text":"ぽかぽかデートの始まり。パーク内で待つ{character}の元へ急ごう"}}
 {"id":"la-quest-chr-00001-1-3","data":{"id":"la-quest-chr-00001-1-3","text":"楽しんだあとは練習にGO！ライブステージにいる{character}と話そう"}}

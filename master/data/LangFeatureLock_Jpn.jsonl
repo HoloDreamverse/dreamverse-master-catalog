@@ -15,6 +15,8 @@
 {"id":"la-feature_lock-gacha-title","data":{"id":"la-feature_lock-gacha-title","text":"ガチャ"}}
 {"id":"la-feature_lock-jump_rope-title","data":{"id":"la-feature_lock-jump_rope-title","text":"ホッピン・ロープ"}}
 {"id":"la-feature_lock-live-title","data":{"id":"la-feature_lock-live-title","text":"ライブ"}}
+{"id":"la-feature_lock-live_tower-description","data":{"id":"la-feature_lock-live_tower-description","text":"解放条件：エリアクエスト｢夢のステージへ！ミッション開始｣クリア"}}
+{"id":"la-feature_lock-live_tower-title","data":{"id":"la-feature_lock-live_tower-title","text":"チャレンジライブ"}}
 {"id":"la-feature_lock-menu-title","data":{"id":"la-feature_lock-menu-title","text":"メニュー"}}
 {"id":"la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title","data":{"id":"la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title","text":"メガスフィアコイン交換所"}}
 {"id":"la-feature_lock-mission_pass-description","data":{"id":"la-feature_lock-mission_pass-description","text":"解放条件：メインクエスト5話クリア"}}
@@ -51,6 +53,7 @@
 {"id":"la-feature_lock-park_print_booth-title","data":{"id":"la-feature_lock-park_print_booth-title","text":"メガプリ"}}
 {"id":"la-feature_lock-park_time_period-title","data":{"id":"la-feature_lock-park_time_period-title","text":"時間変更"}}
 {"id":"la-feature_lock-poster-title","data":{"id":"la-feature_lock-poster-title","text":"メモリー"}}
+{"id":"la-feature_lock-shogi","data":{"id":"la-feature_lock-shogi","text":"ぷかぷかファイト"}}
 {"id":"la-feature_lock-skill_tree-description","data":{"id":"la-feature_lock-skill_tree-description","text":"解放条件：メインクエスト6話クリア"}}
 {"id":"la-feature_lock-skill_tree-title","data":{"id":"la-feature_lock-skill_tree-title","text":"ホロメンボード"}}
 {"id":"la-feature_lock-splash_ball","data":{"id":"la-feature_lock-splash_ball","text":"スプラッシュボール"}}
