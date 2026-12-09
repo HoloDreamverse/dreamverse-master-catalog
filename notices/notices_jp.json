@@ -142,17 +142,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-info-maintenance-261124",
-     "title": "メンテナンスのお知らせ",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/0a851f1ce2cf0cae3b7ff21d87a1e5ac0e207dcd262531375ea396190b58abe8/index.html",
-     "banner_asset_id": "img_banner_full_maintenance-info",
-     "start_time": 1795528800000,
-     "start_time_utc": "2026-11-24T14:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-info-mv-release",
      "title": "一部楽曲のMV追加のお知らせ",
      "type": 4,
@@ -337,6 +326,17 @@
      "banner_asset_id": "img_banner_full_hololive-pass-release",
      "start_time": 1784772000000,
      "start_time_utc": "2026-07-23T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-gacha-common-001",
+     "title": "ホロドリガチャ開催",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/319a9037398310a9f176fc8d11d8090e3f0f55fa3d0eb4f07226d2fa64cf91f9/index.html",
+     "banner_asset_id": "img_banner_full_gacha-common-001",
+     "start_time": 1784685600000,
+     "start_time_utc": "2026-07-22T02:00:00Z",
      "external_url": ""
     }
    ]
