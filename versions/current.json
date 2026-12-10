@@ -4,9 +4,9 @@
   "filesManifest": {
     "bytes": 65899,
     "path": "master/files.json",
-    "sha256": "e74a582a23115035afc34d33104a2d0219d99efbf8b836d82578e9c388e273c0"
+    "sha256": "6fd6e305fc6dcea5158fe0084ade38b4739d1be0e18dd0f34e1032210c5a1814"
   },
-  "masterVersion": "92db6503322b911e6941052ec66d4a10bcc753f3cdb11889c7c7efc90989c78c",
+  "masterVersion": "f3183ebf39419e79f16f3aed9b85300922023160b207dc90f12c39e8a4314f99",
   "package": null,
   "region": "jp"
 }

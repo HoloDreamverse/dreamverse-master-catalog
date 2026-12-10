@@ -1201,7 +1201,7 @@
     },
     "master/data/Music.jsonl": {
       "bytes": 282487,
-      "sha256": "ee539d7d05a3fb76a3c19a648ad2f2f74e55a2b98fc1202c3d3133132c42ff5a"
+      "sha256": "cf54327c1f4765e8177e261a6da7ae9a558a71fe68afa1a168b327e67c702624"
     },
     "master/data/MusicCreativeChartTag.jsonl": {
       "bytes": 1080,
@@ -1661,11 +1661,11 @@
     }
   },
   "generatedBy": "dreamverse-master-updater",
-  "masterVersion": "92db6503322b911e6941052ec66d4a10bcc753f3cdb11889c7c7efc90989c78c",
+  "masterVersion": "f3183ebf39419e79f16f3aed9b85300922023160b207dc90f12c39e8a4314f99",
   "notices": {
     "notices/notices_jp.json": {
       "bytes": 19562,
-      "sha256": "fc9ed6e2e21c2adc3b147e006bc7bd8b1d690711d2dc202b2e23a8ebf2aa9f8f"
+      "sha256": "8a044585cdb6e9a74f4d5892a08818e3cfc133ade45f4a5659a9e6d7fa57657e"
     }
   },
   "region": "jp",
