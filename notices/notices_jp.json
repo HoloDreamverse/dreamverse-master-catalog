@@ -10,6 +10,17 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-birthday-chr-03009-261212",
+     "title": "Happy Birthday！ こぼ・かなえる",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/0168fbacd1dfb8cbd2309d0e6c9b494276e422549a93a1951611584c151ec841/index.html",
+     "banner_asset_id": "img_banner_full_birthday-chr-03009-261212",
+     "start_time": 1797001200000,
+     "start_time_utc": "2026-12-11T15:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gacha-pickup-261206",
      "title": "Your Present, Me♡ガチャ開催！",
      "type": 1,
