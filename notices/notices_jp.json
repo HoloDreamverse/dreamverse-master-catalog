@@ -43,17 +43,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-music-release-261201",
-     "title": "楽曲「HEADSHOT」追加！",
-     "type": 5,
-     "type_name": "music_update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/8968a27926a59bee00c28a83feb61e18adb503eac031b86d002000d81ab3f47e/index.html",
-     "banner_asset_id": "img_banner_full_music-release-m0726",
-     "start_time": 1796126400000,
-     "start_time_utc": "2026-12-01T12:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "新ミニゲーム「ぷかぷかファイト」開幕！",
      "type": 3,
