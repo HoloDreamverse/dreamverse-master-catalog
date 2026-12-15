@@ -10,6 +10,28 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-gacha-pickup-261216-pre",
+     "title": "【予告】輝く☆Illuminated Holidayガチャ開催！",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/e338e6084f574881b48e062f9b1eb6d56ad839cfd0ad8d9b1d9d33fc82003a87/index.html",
+     "banner_asset_id": "img_banner_full_gacha-pickup-261216",
+     "start_time": 1797328800000,
+     "start_time_utc": "2026-12-15T10:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-marathon_event-relay-005-pre",
+     "title": "【予告】スポットライトイベント「冬空へつづく、白い息」開催！",
+     "type": 2,
+     "type_name": "event",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/a088e805299c918c919b900916a50cc852f576dfc34b900318f9e3df07150a52/index.html",
+     "banner_asset_id": "img_banner_full_marathon_event-relay-005",
+     "start_time": 1797328800000,
+     "start_time_utc": "2026-12-15T10:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gacha-pickup-261206",
      "title": "Your Present, Me♡ガチャ開催！",
      "type": 1,
