@@ -54,17 +54,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-mission-training_support-261205",
-     "title": "育成応援ミッション開催！",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/52993a4dde58eed78366b161c8e4b6516282dbdfdf97ef41283da7ff4016d2c5/index.html",
-     "banner_asset_id": "img_banner_full_event-mission-training-support-261205",
-     "start_time": 1796436000000,
-     "start_time_utc": "2026-12-05T02:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "新ミニゲーム「ぷかぷかファイト」開幕！",
      "type": 3,
@@ -106,17 +95,6 @@
      "banner_asset_id": "img_banner_full_shop-membership-261201",
      "start_time": 1796068800000,
      "start_time_utc": "2026-11-30T20:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-mission-shogi_celebration-261125",
-     "title": "ぷかぷかファイト開幕記念ミッション開催！",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f97a3a4a55d4beb3f6ddbfecb388b35f3afcbd4cd4a72682ddeae3a3dd937082/index.html",
-     "banner_asset_id": "img_banner_full_event-mission-shogi-celebration-261125",
-     "start_time": 1795572000000,
-     "start_time_utc": "2026-11-25T02:00:00Z",
      "external_url": ""
     },
     {
