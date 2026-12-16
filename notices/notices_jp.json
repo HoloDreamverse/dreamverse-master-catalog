@@ -21,6 +21,17 @@
      "external_url": ""
     },
     {
+     "id": "notice-news-music-release-261216",
+     "title": "楽曲「ハートにピース」追加！",
+     "type": 5,
+     "type_name": "music_update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/aec1f3079034b5fb5a283b2b4e51d1250c19d5380d12dc503093e4f5e24f4ea9/index.html",
+     "banner_asset_id": "img_banner_full_music-release-m0553",
+     "start_time": 1797422400000,
+     "start_time_utc": "2026-12-16T12:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-marathon_event-relay-005",
      "title": "スポットライトイベント「冬空へつづく、白い息」開催！",
      "type": 2,
@@ -417,6 +428,17 @@
      "start_time": 1784685600000,
      "start_time_utc": "2026-07-22T02:00:00Z",
      "external_url": "https://discord.gg/hololive-dreams"
+    },
+    {
+     "id": "notice-pr-area3_goods_sale",
+     "title": "",
+     "type": 0,
+     "type_name": "unknown",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/93674842932b7f0c10f4652619a7c8ec632d44b9203a29466ee1727b95ab3e16/index.html",
+     "banner_asset_id": "img_banner_full_sub-area3-goods-sale",
+     "start_time": 1797328800000,
+     "start_time_utc": "2026-12-15T10:00:00Z",
+     "external_url": "https://shop.hololivepro.com/pages/hololive-dreams-store"
     }
    ]
   }

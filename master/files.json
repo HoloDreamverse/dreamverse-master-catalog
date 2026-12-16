@@ -29,6 +29,10 @@
       "bytes": 13973050,
       "sha256": "570bf3e593115a4d2996d67e66a166ea1d26a5c9b3f95557f5f80446819cc970"
     },
+    "catalog/catalog_jp_rev128.redacted.json": {
+      "bytes": 13982314,
+      "sha256": "d58a2cfa063d69724b9856d87f6a32168a5d34f0dfff63766730c2c9c6b01298"
+    },
     "catalog/catalog_jp_rev69.redacted.json": {
       "bytes": 11027436,
       "sha256": "c3231f235a5d4f855c0c8f241150c1d00b5842a3d138c6d152af5f3d797a2f03"
@@ -528,8 +532,8 @@
       "sha256": "2740947fc87ce5ed3b19940cf10fda05cec67075d5cee151355d9b2ca91388d6"
     },
     "master/data/LangCharacterVoice_Jpn.jsonl": {
-      "bytes": 5211614,
-      "sha256": "e764dc230a7999e695eb3cd1365c9a3afbbd7949e024cce29808d014455cb6e9"
+      "bytes": 5211617,
+      "sha256": "e20617a7eb74bc8bd0519e747af627cf0e6df1b26cdfde4f9f2b78c7b3cd631a"
     },
     "master/data/LangCharacter_Jpn.jsonl": {
       "bytes": 59478,
@@ -804,12 +808,12 @@
       "sha256": "55ba1b3c09313000a28d96f1a78db987d19073ee20b6d9d360ec50314cee9221"
     },
     "master/data/LangMusicMv_Jpn.jsonl": {
-      "bytes": 19468,
-      "sha256": "144980bf4c2371bec48d680065d95ace677f1509525f51b21b33c1b0216637a9"
+      "bytes": 19565,
+      "sha256": "6e4c5cc55004c14751a7a183bd67fe71dc5d293cd108e9907c628248753653aa"
     },
     "master/data/LangMusic_Jpn.jsonl": {
-      "bytes": 275583,
-      "sha256": "651070239609ec5f9756a9b726a21f16e529fadf2f47635c9439a919c42781c2"
+      "bytes": 276562,
+      "sha256": "6d17cc47fe268764f6b52c3200af0a69bb6f4214d263fd562006a001940d7465"
     },
     "master/data/LangParkAccessory_Jpn.jsonl": {
       "bytes": 24118,
@@ -1204,20 +1208,20 @@
       "sha256": "e15d87bf053708c4cd1e4ba9b703eff0cb1fa6ffa465331c806dc6ae6f399aa3"
     },
     "master/data/Music.jsonl": {
-      "bytes": 286703,
-      "sha256": "1628be6167b9218cf201c304e846c0df4cde7d33d66cac054cbe9b8b9c0fadff"
+      "bytes": 287919,
+      "sha256": "8d669f9f4e39a97fdd0df31c2204ef32d55d9f2a803bd3711c02382a169410f4"
     },
     "master/data/MusicCreativeChartTag.jsonl": {
       "bytes": 1080,
       "sha256": "cc4eab5f48b1a21925d997ceef1893bb1fa56b16d746ccbc5c504e6188d6464a"
     },
     "master/data/MusicDifficulty.jsonl": {
-      "bytes": 151686,
-      "sha256": "2b620efcbedb9c15abd9f4ebe4b427ae8cf53562cfe84c12fb04a818a8e362c9"
+      "bytes": 152281,
+      "sha256": "26b9885a330017191bf8b160702d133db12958edccf196b2555a15c69e8425a3"
     },
     "master/data/MusicDifficultyChart.jsonl": {
-      "bytes": 199038,
-      "sha256": "9c66222e50e587a1e692805d701aafb4f9bdec7b814fe0520dcaa345c6ae014c"
+      "bytes": 199819,
+      "sha256": "c72bffcefd6330601de984db97a32e689648db19e2f7bff87b94f65e25e22446"
     },
     "master/data/MusicDifficultyConfiguration.jsonl": {
       "bytes": 252,
@@ -1228,16 +1232,16 @@
       "sha256": "3702a5b5232113b015624a2ed747ce77dd9652ef5aeb5cc75c6cf7fcdadc54ec"
     },
     "master/data/MusicMv.jsonl": {
-      "bytes": 113580,
-      "sha256": "6fcbbdd2169257b97db67ebb7ea5bbed3e14da541e48052b2b9a5b5e26f0fd1c"
+      "bytes": 114178,
+      "sha256": "33885975e7eeb021d400479acdcf3001a5b2cb3bb2ef261c480982f9eb0defbe"
     },
     "master/data/MusicMvCategory.jsonl": {
       "bytes": 687,
       "sha256": "b88722454d25a99bede96a351a74bcc26c1dc4d25619f3e9ce75ac39c4279106"
     },
     "master/data/MusicStartupNotification.jsonl": {
-      "bytes": 21098,
-      "sha256": "786071187bb58db3da6d9c9bc2328fad2e60a870dbe863e78886c90ce0888bc9"
+      "bytes": 21290,
+      "sha256": "f4128f6ab0b27449c9510825a5571fbe60df89d276f2e15015eaaa9a8afaaf9f"
     },
     "master/data/OctoSetting.jsonl": {
       "bytes": 190,
@@ -1665,11 +1669,11 @@
     }
   },
   "generatedBy": "dreamverse-master-updater",
-  "masterVersion": "c5d099e9ef3e2d213b4bce52dd1f9d7deeb148055fb4ee60f1da6606687b0589",
+  "masterVersion": "8e0305397f9ad3acf888aa1507b623efd9c64204d126e9fe6e8f8f7697f6e7d1",
   "notices": {
     "notices/notices_jp.json": {
-      "bytes": 17533,
-      "sha256": "f1631cc4132461d66576b280e0e2d9b3af937c354fa1a64843f87d3a361f2e48"
+      "bytes": 18513,
+      "sha256": "4bf77538ded111da6317556d961fbaa4475f1eccadf37f66114606b178274c72"
     }
   },
   "region": "jp",

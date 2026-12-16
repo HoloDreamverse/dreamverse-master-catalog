@@ -251,6 +251,7 @@
 {"id":"la-music_arranger-m0550","data":{"id":"la-music_arranger-m0550","text":"Dyolow, Gerald Liu"}}
 {"id":"la-music_arranger-m0551","data":{"id":"la-music_arranger-m0551","text":"DYES IWASAKI (FAKE TYPE.)"}}
 {"id":"la-music_arranger-m0552","data":{"id":"la-music_arranger-m0552","text":"めろくる"}}
+{"id":"la-music_arranger-m0553","data":{"id":"la-music_arranger-m0553","text":"すりぃ"}}
 {"id":"la-music_arranger-m0726","data":{"id":"la-music_arranger-m0726","text":"TeddyLoid,MATZ"}}
 {"id":"la-music_arranger-m9999","data":{"id":"la-music_arranger-m9999","text":"秋浦智裕"}}
 {"id":"la-music_arranger_ruby-m0001","data":{"id":"la-music_arranger_ruby-m0001","text":"あきうらともひろ"}}
@@ -506,6 +507,7 @@
 {"id":"la-music_arranger_ruby-m0550","data":{"id":"la-music_arranger_ruby-m0550","text":"でぃおろうじぇらるどりゅー"}}
 {"id":"la-music_arranger_ruby-m0551","data":{"id":"la-music_arranger_ruby-m0551","text":"だいすいわさきふぇいくたいぷ"}}
 {"id":"la-music_arranger_ruby-m0552","data":{"id":"la-music_arranger_ruby-m0552","text":"めろくる"}}
+{"id":"la-music_arranger_ruby-m0553","data":{"id":"la-music_arranger_ruby-m0553","text":"すりぃ"}}
 {"id":"la-music_arranger_ruby-m0726","data":{"id":"la-music_arranger_ruby-m0726","text":"てでぃろいどまっつ"}}
 {"id":"la-music_arranger_ruby-m9999","data":{"id":"la-music_arranger_ruby-m9999","text":"あきうらともひろ"}}
 {"id":"la-music_composer-m0001","data":{"id":"la-music_composer-m0001","text":"中野領太"}}
@@ -761,6 +763,7 @@
 {"id":"la-music_composer-m0550","data":{"id":"la-music_composer-m0550","text":"Dyolow, Gerald Liu"}}
 {"id":"la-music_composer-m0551","data":{"id":"la-music_composer-m0551","text":"FAKE TYPE."}}
 {"id":"la-music_composer-m0552","data":{"id":"la-music_composer-m0552","text":"めろくる"}}
+{"id":"la-music_composer-m0553","data":{"id":"la-music_composer-m0553","text":"すりぃ"}}
 {"id":"la-music_composer-m0726","data":{"id":"la-music_composer-m0726","text":"TeddyLoid,MATZ"}}
 {"id":"la-music_composer-m9999","data":{"id":"la-music_composer-m9999","text":"中野領太"}}
 {"id":"la-music_composer_ruby-m0001","data":{"id":"la-music_composer_ruby-m0001","text":"なかのりょうた"}}
@@ -1016,6 +1019,7 @@
 {"id":"la-music_composer_ruby-m0550","data":{"id":"la-music_composer_ruby-m0550","text":"でぃおろうじぇらるどりゅー"}}
 {"id":"la-music_composer_ruby-m0551","data":{"id":"la-music_composer_ruby-m0551","text":"ふぇいくたいぷ"}}
 {"id":"la-music_composer_ruby-m0552","data":{"id":"la-music_composer_ruby-m0552","text":"めろくる"}}
+{"id":"la-music_composer_ruby-m0553","data":{"id":"la-music_composer_ruby-m0553","text":"すりぃ"}}
 {"id":"la-music_composer_ruby-m0726","data":{"id":"la-music_composer_ruby-m0726","text":"てでぃろいどまっつ"}}
 {"id":"la-music_composer_ruby-m9999","data":{"id":"la-music_composer_ruby-m9999","text":"なかのりょうた"}}
 {"id":"la-music_lock_description-m0009","data":{"id":"la-music_lock_description-m0009","text":"解放条件：「星街すいせい」ホロメンクエストクリア"}}
@@ -1328,6 +1332,7 @@
 {"id":"la-music_lyricist-m0550","data":{"id":"la-music_lyricist-m0550","text":"Davidbeatt, Manutized"}}
 {"id":"la-music_lyricist-m0551","data":{"id":"la-music_lyricist-m0551","text":"TOPHAMHAT-KYO (FAKE TYPE.)"}}
 {"id":"la-music_lyricist-m0552","data":{"id":"la-music_lyricist-m0552","text":"めろくる"}}
+{"id":"la-music_lyricist-m0553","data":{"id":"la-music_lyricist-m0553","text":"すりぃ"}}
 {"id":"la-music_lyricist-m0726","data":{"id":"la-music_lyricist-m0726","text":"TeddyLoid,Hakos Baelz"}}
 {"id":"la-music_lyricist-m9999","data":{"id":"la-music_lyricist-m9999","text":"金丸佳史"}}
 {"id":"la-music_lyricist_ruby-m0001","data":{"id":"la-music_lyricist_ruby-m0001","text":"かなまるよしふみ"}}
@@ -1583,6 +1588,7 @@
 {"id":"la-music_lyricist_ruby-m0550","data":{"id":"la-music_lyricist_ruby-m0550","text":"でいう゛ぃっどびーとまにゅたいずど"}}
 {"id":"la-music_lyricist_ruby-m0551","data":{"id":"la-music_lyricist_ruby-m0551","text":"とっぷはむはっときょうふぇいくたいぷ"}}
 {"id":"la-music_lyricist_ruby-m0552","data":{"id":"la-music_lyricist_ruby-m0552","text":"めろくる"}}
+{"id":"la-music_lyricist_ruby-m0553","data":{"id":"la-music_lyricist_ruby-m0553","text":"すりぃ"}}
 {"id":"la-music_lyricist_ruby-m0726","data":{"id":"la-music_lyricist_ruby-m0726","text":"てでぃろいどはこすべーるず"}}
 {"id":"la-music_lyricist_ruby-m9999","data":{"id":"la-music_lyricist_ruby-m9999","text":"かなまるよしふみ"}}
 {"id":"la-music_title-m0001","data":{"id":"la-music_title-m0001","text":"Shiny Smily Story (2022 ver.)"}}
@@ -1838,6 +1844,7 @@
 {"id":"la-music_title-m0550","data":{"id":"la-music_title-m0550","text":"Lucu Juga"}}
 {"id":"la-music_title-m0551","data":{"id":"la-music_title-m0551","text":"ENDLESS FES"}}
 {"id":"la-music_title-m0552","data":{"id":"la-music_title-m0552","text":"LOVE MISSION♡"}}
+{"id":"la-music_title-m0553","data":{"id":"la-music_title-m0553","text":"ハートにピース"}}
 {"id":"la-music_title-m0726","data":{"id":"la-music_title-m0726","text":"HEADSHOT"}}
 {"id":"la-music_title-m9999","data":{"id":"la-music_title-m9999","text":"Shiny Smily Story (2022 ver.)"}}
 {"id":"la-music_title_ruby-m0001","data":{"id":"la-music_title_ruby-m0001","text":"しゃいにーすまいりーすとーりー2022ばーじょん"}}
@@ -2093,6 +2100,7 @@
 {"id":"la-music_title_ruby-m0550","data":{"id":"la-music_title_ruby-m0550","text":"るちゅじゅが"}}
 {"id":"la-music_title_ruby-m0551","data":{"id":"la-music_title_ruby-m0551","text":"えんどれすふぇす"}}
 {"id":"la-music_title_ruby-m0552","data":{"id":"la-music_title_ruby-m0552","text":"らぶみっしょん"}}
+{"id":"la-music_title_ruby-m0553","data":{"id":"la-music_title_ruby-m0553","text":"はーとにぴーす"}}
 {"id":"la-music_title_ruby-m0726","data":{"id":"la-music_title_ruby-m0726","text":"へっどしょっと"}}
 {"id":"la-music_title_ruby-m9999","data":{"id":"la-music_title_ruby-m9999","text":"しゃいにーすまいりーすとーりー2022ばーじょん"}}
 {"id":"la-singer_name-m0001","data":{"id":"la-singer_name-m0001","text":"hololive IDOL PROJECT"}}
@@ -2348,6 +2356,7 @@
 {"id":"la-singer_name-m0550","data":{"id":"la-singer_name-m0550","text":"Airani Iofifteen       "}}
 {"id":"la-singer_name-m0551","data":{"id":"la-singer_name-m0551","text":"夏色まつり"}}
 {"id":"la-singer_name-m0552","data":{"id":"la-singer_name-m0552","text":"Vestia Zeta    "}}
+{"id":"la-singer_name-m0553","data":{"id":"la-singer_name-m0553","text":"鷹嶺ルイ"}}
 {"id":"la-singer_name-m0726","data":{"id":"la-singer_name-m0726","text":"Hakos Baelz"}}
 {"id":"la-singer_name-m9999","data":{"id":"la-singer_name-m9999","text":"hololive IDOL PROJECT"}}
 {"id":"la-singer_name_ruby-m0001","data":{"id":"la-singer_name_ruby-m0001","text":"ほろらいぶあいどるぷろじぇくと"}}
@@ -2603,5 +2612,6 @@
 {"id":"la-singer_name_ruby-m0550","data":{"id":"la-singer_name_ruby-m0550","text":"あいらにいおふぃふてぃーん"}}
 {"id":"la-singer_name_ruby-m0551","data":{"id":"la-singer_name_ruby-m0551","text":"なついろまつり"}}
 {"id":"la-singer_name_ruby-m0552","data":{"id":"la-singer_name_ruby-m0552","text":"べすてぃあぜーた"}}
+{"id":"la-singer_name_ruby-m0553","data":{"id":"la-singer_name_ruby-m0553","text":"たかねるい"}}
 {"id":"la-singer_name_ruby-m0726","data":{"id":"la-singer_name_ruby-m0726","text":"はこすべーるず"}}
 {"id":"la-singer_name_ruby-m9999","data":{"id":"la-singer_name_ruby-m9999","text":"ほろらいぶあいどるぷろじぇくと"}}

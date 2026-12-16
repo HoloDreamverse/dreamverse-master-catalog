@@ -1,7 +1,7 @@
 {
   "region": "jp",
   "appVersion": "1.3.1",
-  "version": "c5d099e9ef3e2d213b4bce52dd1f9d7deeb148055fb4ee60f1da6606687b0589",
+  "version": "8e0305397f9ad3acf888aa1507b623efd9c64204d126e9fe6e8f8f7697f6e7d1",
   "packCount": 394,
   "packs": [
     {
@@ -886,10 +886,10 @@
     },
     {
       "type": "LangCharacterVoice_Jpn",
-      "fileName": "85452342fc897e4de511bea16ab7174fd156eb622c87f7306116ce3643cd27be",
+      "fileName": "216f6f245c5cd80067fe7c4b7f086353868497ae18e0e1216a8b17909a6e45c6",
       "fileSize": 6512640,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangCharacterVoice_Jpn/85452342fc897e4de511bea16ab7174fd156eb622c87f7306116ce3643cd27be",
-      "cryptoKeySha256": "6c08430783bacc67af52b6671125216329a745cfb53fda34176f621465503f48",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangCharacterVoice_Jpn/216f6f245c5cd80067fe7c4b7f086353868497ae18e0e1216a8b17909a6e45c6",
+      "cryptoKeySha256": "0fa439b2ed59b504bf61fe7a34a65b46a9246b2ad76a65ee72d17ba64e1cb1b4",
       "cryptoKeyLength": 64
     },
     {
@@ -1438,18 +1438,18 @@
     },
     {
       "type": "LangMusicMv_Jpn",
-      "fileName": "3b7d8d6a893f049b2f934067c321944eb7b291c61707c341e94a85252c20a393",
-      "fileSize": 40960,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusicMv_Jpn/3b7d8d6a893f049b2f934067c321944eb7b291c61707c341e94a85252c20a393",
-      "cryptoKeySha256": "4c8921b4e37ebf707cc874ea8ae7827feaa3bde7f931412edd26411404c1326c",
+      "fileName": "7cb4223216a921d62d7a4409b08fa294e5e88cfec9f95a91db5c6e97e70aa212",
+      "fileSize": 45056,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusicMv_Jpn/7cb4223216a921d62d7a4409b08fa294e5e88cfec9f95a91db5c6e97e70aa212",
+      "cryptoKeySha256": "9f306a651e2fb054d3ddaecdf07fd3dd709c03c2b8055b781596c9a3d4fe1467",
       "cryptoKeyLength": 64
     },
     {
       "type": "LangMusic_Jpn",
-      "fileName": "39633cf0b9b561d8ea9464deabc728b78d02df9a7d1f281e945bf8bdb0eb4860",
-      "fileSize": 323584,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusic_Jpn/39633cf0b9b561d8ea9464deabc728b78d02df9a7d1f281e945bf8bdb0eb4860",
-      "cryptoKeySha256": "e10a6f5f4b580df19d40e1c74e3db418677cdc9ea1a43803a1500f3d7aa46ab2",
+      "fileName": "b72cc5d555eb5d36a492f3fd40839852b819bd8b455d297f19a9df4a967dfeb4",
+      "fileSize": 327680,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusic_Jpn/b72cc5d555eb5d36a492f3fd40839852b819bd8b455d297f19a9df4a967dfeb4",
+      "cryptoKeySha256": "e5590f57af029683c0592eb775d3fe5d6f60fd4f2789bafb369d647dd2298605",
       "cryptoKeyLength": 64
     },
     {
@@ -2238,10 +2238,10 @@
     },
     {
       "type": "Music",
-      "fileName": "289ec4d46b12ffb502d6d8901931517a148ebd843bfd7bf8175d034211b99d55",
+      "fileName": "ccfc8d11dc925dd96710b9170d18ba4acc7a35ce24bfb7406962f7a7af0b624f",
       "fileSize": 147456,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Music/289ec4d46b12ffb502d6d8901931517a148ebd843bfd7bf8175d034211b99d55",
-      "cryptoKeySha256": "737c347e3b8af7137359f8adf84c184feece19c94e9986f89e8b907fb0086514",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Music/ccfc8d11dc925dd96710b9170d18ba4acc7a35ce24bfb7406962f7a7af0b624f",
+      "cryptoKeySha256": "f8052c14dd16ed27d93008f2a63d5b468825411132c483dbc7adae5dd92cc450",
       "cryptoKeyLength": 64
     },
     {
@@ -2254,18 +2254,18 @@
     },
     {
       "type": "MusicDifficulty",
-      "fileName": "e5119690cde3f9e1b1be5ee9fa2a54095c634ea750bc4fc12f65d976fcad2a53",
+      "fileName": "0edbd6d81160ca3906956916486f32578b36788bd2beca88db786046b585658b",
       "fileSize": 77824,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicDifficulty/e5119690cde3f9e1b1be5ee9fa2a54095c634ea750bc4fc12f65d976fcad2a53",
-      "cryptoKeySha256": "4c10783f785a92350ac0182aa6aecb1857b6368e1ef796d301d6f8e46f83d209",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicDifficulty/0edbd6d81160ca3906956916486f32578b36788bd2beca88db786046b585658b",
+      "cryptoKeySha256": "6d6fae61c7021ff9bc78f6a981016c4f35545a203348e1c720ddc2dbc74dcf28",
       "cryptoKeyLength": 64
     },
     {
       "type": "MusicDifficultyChart",
-      "fileName": "a1d07479481174cb10b709fc5c35451c2a62ca3b4fcc658417a4f0d8641b9908",
+      "fileName": "2a0706fc1922e8cb87c2f4b373c674e578b6d05f77262b1b8134277788d5d8e7",
       "fileSize": 65536,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicDifficultyChart/a1d07479481174cb10b709fc5c35451c2a62ca3b4fcc658417a4f0d8641b9908",
-      "cryptoKeySha256": "b94e5c1d244d388af9ff2d691ce93ee50c88e0aaf393ea4b00db71b9b86da2c3",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicDifficultyChart/2a0706fc1922e8cb87c2f4b373c674e578b6d05f77262b1b8134277788d5d8e7",
+      "cryptoKeySha256": "d699044c2542011df334655479c9388cb254017cc2c6674db5a57cb8e1695cbc",
       "cryptoKeyLength": 64
     },
     {
@@ -2286,10 +2286,10 @@
     },
     {
       "type": "MusicMv",
-      "fileName": "944a32206b762d2a7641d717155ba4c559a8acb6dea159db6fc98efd4c88da70",
+      "fileName": "ae49b65fb66c9ec4acba24146e79b53886ae2c6f590d2a7afa45a2583424984e",
       "fileSize": 81920,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicMv/944a32206b762d2a7641d717155ba4c559a8acb6dea159db6fc98efd4c88da70",
-      "cryptoKeySha256": "e714601538ec45f8c2ab05b680d56f801ffcbcb7450e0fce866c294da9753215",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicMv/ae49b65fb66c9ec4acba24146e79b53886ae2c6f590d2a7afa45a2583424984e",
+      "cryptoKeySha256": "7d1902ada6901f2267bcea8742ae53fda06645b224ceb9ca627371c170e4e20f",
       "cryptoKeyLength": 64
     },
     {
@@ -2302,10 +2302,10 @@
     },
     {
       "type": "MusicStartupNotification",
-      "fileName": "5f7e43f00e7f1464c8530de704c6bca3a19c417063c584fb364c0d3c72c9a1ed",
+      "fileName": "4a44997f7bc29f8cd7262e1ad97ef59073b517863532df842d0458e5abec90fd",
       "fileSize": 32768,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicStartupNotification/5f7e43f00e7f1464c8530de704c6bca3a19c417063c584fb364c0d3c72c9a1ed",
-      "cryptoKeySha256": "27060534bc31c4e67e8bfc078ea7b001534497d752f764e693a8622b92357421",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicStartupNotification/4a44997f7bc29f8cd7262e1ad97ef59073b517863532df842d0458e5abec90fd",
+      "cryptoKeySha256": "f933d0671bfa9a21af9fada53294378bb292f84fb74aa0a83002bd66f090bbcd",
       "cryptoKeyLength": 64
     },
     {
