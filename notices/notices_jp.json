@@ -43,17 +43,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-marathon_event-normal-011",
-     "title": "スコアチャレンジイベント「雪の聖夜にリボンをほどいて」開催！",
-     "type": 2,
-     "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/9213d479b98ac08849586bdbd51f0d4b481cd0af7cf87434fbaa522e0f554c4d/index.html",
-     "banner_asset_id": "img_banner_full_marathon_event-normal-011",
-     "start_time": 1796526000000,
-     "start_time_utc": "2026-12-06T03:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "新ミニゲーム「ぷかぷかファイト」開幕！",
      "type": 3,
