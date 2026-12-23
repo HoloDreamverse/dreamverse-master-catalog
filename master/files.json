@@ -41,6 +41,10 @@
       "bytes": 13987301,
       "sha256": "219c607b2814f296e54089680f1866daef399722a491416f75da038d09cbd350"
     },
+    "catalog/catalog_jp_rev132.redacted.json": {
+      "bytes": 13992706,
+      "sha256": "de086e7afb658601e219bdb6a621a35924565acf41ed5ad4f0002037d11cb93d"
+    },
     "catalog/catalog_jp_rev69.redacted.json": {
       "bytes": 11027436,
       "sha256": "c3231f235a5d4f855c0c8f241150c1d00b5842a3d138c6d152af5f3d797a2f03"
@@ -1625,7 +1629,7 @@
     },
     "master/data/StartupNotification.jsonl": {
       "bytes": 14046,
-      "sha256": "efcba3dbe2f0fd86d3745f7985bb215d0eac5ea11aaea090172aa329c497037c"
+      "sha256": "297072cf82238a3437186dd504987ab73b33625433702d8409d831b401d031fc"
     },
     "master/data/Story.jsonl": {
       "bytes": 41286,
@@ -1677,11 +1681,11 @@
     }
   },
   "generatedBy": "dreamverse-master-updater",
-  "masterVersion": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
+  "masterVersion": "9577810ac9131efe50030d579448e5ace34a99868db5fb075d6dffa41361c250",
   "notices": {
     "notices/notices_jp.json": {
-      "bytes": 19445,
-      "sha256": "af54cb4a34f10c7d9a1829b2bacb348e9da9f77a5b7a761be6684f5e2015a0e5"
+      "bytes": 20059,
+      "sha256": "33a9f36faeedffdcbc4031799b65718ef11f89f5676d0e10865ffe6790e2f978"
     }
   },
   "region": "jp",
