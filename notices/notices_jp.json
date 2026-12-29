@@ -1,7 +1,7 @@
 {
  "format": "hololive-dreams-notices",
  "region": "jp",
- "app_version": "1.3.1",
+ "app_version": "1.3.100",
  "categories": [
   {
    "id": "notice_category-news",
@@ -10,36 +10,168 @@
    "display_type_name": "normal",
    "notices": [
     {
-     "id": "notice-news-gacha-pickup-261226-pre",
-     "title": "【予告】歌って踊って♪Dreaming Idolガチャ開催！",
+     "id": "notice-news-gacha-pickup-261226",
+     "title": "歌って踊って♪Dreaming Idolガチャ開催！",
      "type": 1,
      "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/9ef847d6e7eabebfc9a8f272190e900b584fb9fcccd0ebe7c7873f0cbfea576c/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/a8e8e52adf3dd5818c51ec1515c7d502813fceb2618d3f92c985b7395b304c86/index.html",
      "banner_asset_id": "img_banner_full_gacha-pickup-261226",
-     "start_time": 1798030800000,
-     "start_time_utc": "2026-12-23T13:00:00Z",
+     "start_time": 1798250400000,
+     "start_time_utc": "2026-12-26T02:00:00Z",
      "external_url": ""
     },
     {
-     "id": "notice-marathon_event-normal-012-pre",
-     "title": "【予告】スコアチャレンジイベント「止まらないコール、色づく世界」開催！",
+     "id": "notice-marathon_event-normal-012",
+     "title": "スコアチャレンジイベント「止まらないコール、色づく世界」開催！",
      "type": 2,
      "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/6fb7721edd5ab1e982174a3cce23ad30f703ba9a6f840dd4d04f8fdc2adaf215/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/6ddc2dd152279223d9f3587a310f6bc2b63643b55b5b0a7830f60bfe44ac529b/index.html",
      "banner_asset_id": "img_banner_full_marathon_event-normal-012",
-     "start_time": 1798030800000,
-     "start_time_utc": "2026-12-23T13:00:00Z",
+     "start_time": 1798254000000,
+     "start_time_utc": "2026-12-26T03:00:00Z",
      "external_url": ""
     },
     {
-     "id": "notice-news-info-live-update-261223-pre",
-     "title": "【予告】リズムゲーム大型アップデート！",
+     "id": "notice-news-gacha-daily-free10-261226",
+     "title": "CM放映記念！10日間連続！無料10連ガチャ開催！",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/86c40b9b9236b6bd98b53ade6768b77911d8f70e5ea51fd62b4df8acde0ebda2/index.html",
+     "banner_asset_id": "img_banner_full_gacha-daily-free10-261226",
+     "start_time": 1798250400000,
+     "start_time_utc": "2026-12-26T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-shop-stone-cm_start-261226",
+     "title": "CM放映を記念して期間限定パックが登場",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/850468a3f507919d025ac2b42cab2f824bc9735d35f2d3548edf8f19db72a410/index.html",
+     "banner_asset_id": "img_banner_full_shop-stone-cm-start-261226",
+     "start_time": 1798250400000,
+     "start_time_utc": "2026-12-26T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-gacha-fixed-261226",
+     "title": "CM放映記念！1人★5確定ガチャ開催！",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/3e863c016b715d77b20e3c2320bdbdb3ae7ae6ffb01c4e2eff889588469289e4/index.html",
+     "banner_asset_id": "img_banner_full_gacha-fixed-261226",
+     "start_time": 1798250400000,
+     "start_time_utc": "2026-12-26T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-gacha-member-select-261226",
+     "title": "CM放映記念！選べる！★5メンバーガチャ開催！",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/16ae40a3d05d7d082807a98080e8dfeb6a6aa92ae57d33e77906dee50c7d67e3/index.html",
+     "banner_asset_id": "img_banner_full_gacha-member-261226",
+     "start_time": 1798250400000,
+     "start_time_utc": "2026-12-26T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-anniv-261225",
+     "title": "もうすぐハーフアニバーサリー記念キャンペーン！",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/defc30e61ceda796463baf606865406d41c5c92af5170fb844edfb99f752b5d9/index.html",
+     "banner_asset_id": "img_banner_full_info-anniv-261225",
+     "start_time": 1798164000000,
+     "start_time_utc": "2026-12-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-live-update-261225",
+     "title": "リズムゲーム大型アップデート！",
      "type": 3,
      "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/a28e426c0b109fa36490b643760f098a644744c5e29083f9d620e27b310fb889/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/893cfbf9c2df2a03cbfdff12afbb450a95cda85f6a6e0676c2ae0a69de334b19/index.html",
      "banner_asset_id": "img_banner_full_info-live-update-261225",
-     "start_time": 1798030800000,
-     "start_time_utc": "2026-12-23T13:00:00Z",
+     "start_time": 1798164000000,
+     "start_time_utc": "2026-12-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-exchange-anniv_half_comingup-261225",
+     "title": "もうすぐハーフアニバーサリーを記念した交換所が「ねぽらぼマート」に登場！",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/aaa404bf6c70a9e73313f6f5da0ef7b67ca3104402337601f1f664456065dbd7/index.html",
+     "banner_asset_id": "img_banner_full_exchange-anniv-half-comingup-261225",
+     "start_time": 1798146000000,
+     "start_time_utc": "2026-12-24T21:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-area_clear_cp-261225",
+     "title": "もうすぐ新エリア開幕！エリアクリア応援キャンペーン",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/7f656cf252ada1ed3574e989e5104f977bec1f295e4cd388a457a5f2d114bbf7/index.html",
+     "banner_asset_id": "img_banner_full_content-area-clear-cp-261225",
+     "start_time": 1798164000000,
+     "start_time_utc": "2026-12-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-login_bonus-event-261225",
+     "title": "もうすぐハーフアニバーサリー記念！ログインボーナス開催！",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/564efbcc9d8e03717a04f65b051ab051b27f32b999562e465eb904205722cae6/index.html",
+     "banner_asset_id": "img_banner_full_login-bonus-event-261225",
+     "start_time": 1798146000000,
+     "start_time_utc": "2026-12-24T21:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-mission-anniv_half_comingup-261225",
+     "title": "もうすぐハーフアニバーサリー記念ミッション開催！",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/9b9fa619c8eadd56a0cce6896a32bfd47528bca7a011deb0308fc37c3d91f1e3/index.html",
+     "banner_asset_id": "img_banner_full_event-mission-anniv-half-comingup-261225",
+     "start_time": 1798164000000,
+     "start_time_utc": "2026-12-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-update-261225",
+     "title": "Ver.1.3.100アップデートのお知らせ",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/a80d5e5b01a2e24b40bad4678a0969ea2fc43ab0ebb3e746d3fc086324aa153d/index.html",
+     "banner_asset_id": "img_banner_full_update-info",
+     "start_time": 1798146000000,
+     "start_time_utc": "2026-12-24T21:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-mv-release",
+     "title": "一部楽曲のMV追加のお知らせ",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/2b5b43d202c5af9bee0d7ba632ae2754e449f2f17052d32233757dc875a94f63/index.html",
+     "banner_asset_id": "",
+     "start_time": 1785200400000,
+     "start_time_utc": "2026-07-28T01:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-year_end_support-261225",
+     "title": "年末年始のお問い合わせ対応について",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/614c9ef6e8fe3ad215a7bee2a9a4ebc25ab24da4926af7d9ef09ab1b8d75a46c/index.html",
+     "banner_asset_id": "",
+     "start_time": 1798146000000,
+     "start_time_utc": "2026-12-24T21:00:00Z",
      "external_url": ""
     },
     {
@@ -73,17 +205,6 @@
      "banner_asset_id": "img_banner_full_shop-membership-270101",
      "start_time": 1797904800000,
      "start_time_utc": "2026-12-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-pickup-261216",
-     "title": "輝く☆Illuminated Holidayガチャ開催！",
-     "type": 1,
-     "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/c5baee5a551f22400eb46e9bc9724f937ba4c3e2232949ac935f5ca1f0258a5c/index.html",
-     "banner_asset_id": "img_banner_full_gacha-pickup-261216",
-     "start_time": 1797386400000,
-     "start_time_utc": "2026-12-16T02:00:00Z",
      "external_url": ""
     },
     {
@@ -164,17 +285,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-info-mv-release",
-     "title": "一部楽曲のMV追加のお知らせ",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/a725fbc08061d103cbc869575eab9deedbdf803b323fc5ed9cc8fa58c3ecaab5/index.html",
-     "banner_asset_id": "",
-     "start_time": 1785200400000,
-     "start_time_utc": "2026-07-28T01:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-info-update-261028",
      "title": "Ver.1.2.100アップデートのお知らせ",
      "type": 3,
@@ -228,116 +338,6 @@
      "start_time": 1788919200000,
      "start_time_utc": "2026-09-09T02:00:00Z",
      "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-chase",
-     "title": "新ミニゲーム「くらやみチェイス」開幕！",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/5a4ce122ef4f01606ad1f207122536c531ad9d2d3f8af7e21a9b4fa0eac17f04/index.html",
-     "banner_asset_id": "img_banner_full_minigame-chase-260828",
-     "start_time": 1787882400000,
-     "start_time_utc": "2026-08-28T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260828",
-     "title": "Ver.1.1.0アップデートのお知らせ",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/ad84906763a6cac08e06313119cdab9b6e87f65087b1859a137cbf12f407b353/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1787882400000,
-     "start_time_utc": "2026-08-28T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-creative-chart-01",
-     "title": "クリエイト譜面の投稿について",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/0bc68b61cbbd030392d92c387b29a399f1944a8f40933b029568c71768a43b8c/index.html",
-     "banner_asset_id": "",
-     "start_time": 1785999600000,
-     "start_time_utc": "2026-08-06T07:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260805",
-     "title": "Ver.1.0.101アップデートのお知らせ",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/7109cd928a260237fcccd10ef9f25e0533ab1b88cff795135d414b5efd559f9b/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1785927600000,
-     "start_time_utc": "2026-08-05T11:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260730",
-     "title": "Ver.1.0.100アップデートのお知らせ",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/6835287b543ef3c6ee5d8d7308204a60b50c0d616660b5d3d23d0ce4d1d2aa3d/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1785382200000,
-     "start_time_utc": "2026-07-30T03:30:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info_campaign-release",
-     "title": "「ホロライブドリームス」正式サービス開始",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/97e6bb042f25f364e2ee99bc9fa65e777c372a5dae3468905c566ea43cceb750/index.html",
-     "banner_asset_id": "img_banner_full_info-campaign-release",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-mission_beginner-release",
-     "title": "初心者ミッション開催",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/b31b1b5a8522ce670d5e1c135820555893b84dba213534bb9f4698a768e2b383/index.html",
-     "banner_asset_id": "img_banner_full_event-mission-beginner-mission",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-fixed-beginner-001",
-     "title": "48時間限定！1人★5確定！スタートダッシュガチャ開催",
-     "type": 1,
-     "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/6bb82caee65d8e3c8f95d8c36cd1d6d2e238f10540f76974b1d1ac842803c9be/index.html",
-     "banner_asset_id": "img_banner_full_gacha-fixed-beginner-001",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-beginner-select-001",
-     "title": "7日間限定！選べる！初心者応援ガチャ開催",
-     "type": 1,
-     "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/edc924dfbc71c0e5da9f8af382c0f3114313edf464877df57cc9872dffe580c8/index.html",
-     "banner_asset_id": "img_banner_full_gacha-beginner-select-001",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-shop_startdash-release",
-     "title": "リリースを記念して期間限定パックが登場",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/487a2fcc40edfe31f5035aa5bb474e69d3544afa1f6629c62e19d2c15e4ff8e1/index.html",
-     "banner_asset_id": "img_banner_full_shop-startdash-release",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
-     "external_url": ""
     }
    ]
   },
@@ -348,33 +348,22 @@
    "display_type_name": "normal",
    "notices": [
     {
-     "id": "notice-mal-list-fixed",
-     "title": "修正済みの不具合",
+     "id": "notice-mal-list-confirmed",
+     "title": "現在確認している不具合",
      "type": 100,
      "type_name": "bug",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/00da7d6a77fbc0a222597a8ca860d1c282540acbf70862e7ae1013a74cf0c04f/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/31ff723782d685886470ca118c3d603ccac17ae674957924bcef32877f64443f/index.html",
      "banner_asset_id": "",
      "start_time": 1787875200000,
      "start_time_utc": "2026-08-28T00:00:00Z",
      "external_url": ""
     },
     {
-     "id": "notice-mal-v1-3-0-post-update-issues",
-     "title": "Ver.1.3.0アップデート後の不具合に関するお詫びと今後の対応について",
+     "id": "notice-mal-list-fixed",
+     "title": "修正済みの不具合",
      "type": 100,
      "type_name": "bug",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/650eb96837c2786776d7299b26decd041d1be4f184dc273f2e3c5a3164966dc1/index.html",
-     "banner_asset_id": "",
-     "start_time": 1795779000000,
-     "start_time_utc": "2026-11-27T11:30:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-mal-list-confirmed",
-     "title": "現在確認している不具合",
-     "type": 100,
-     "type_name": "bug",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/3f30a3b1eb09d3569bb67661f20e28d7138353bea316ac2de563cc7476beb0cb/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/96a8ebc2de65eaa2443778389bc1e17656b43377d3e09e1c4151ba43bd435a81/index.html",
      "banner_asset_id": "",
      "start_time": 1787875200000,
      "start_time_utc": "2026-08-28T00:00:00Z",

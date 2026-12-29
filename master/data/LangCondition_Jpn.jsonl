@@ -10,6 +10,9 @@
 {"id":"la-cd-exchange_booth-facility-a03-resortshop-first_time_limited-next_lineup_view","data":{"id":"la-cd-exchange_booth-facility-a03-resortshop-first_time_limited-next_lineup_view","text":"11月以降毎月リセット"}}
 {"id":"la-cd-exchange_booth-facility-a03-resortshop-initial_lineup","data":{"id":"la-cd-exchange_booth-facility-a03-resortshop-initial_lineup","text":"メインクエスト｢水上のラグジュアリー施設｣をクリアすると解放できます"}}
 {"id":"la-cd-exchange_booth-facility-a03-resortshop-initial_lineup-description","data":{"id":"la-cd-exchange_booth-facility-a03-resortshop-initial_lineup-description","text":"メインクエスト｢水上のラグジュアリー施設｣をクリアすると解放できます"}}
+{"id":"la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0032-description","data":{"id":"la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0032-description","text":"解放条件：メインクエスト2章クリア"}}
+{"id":"la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0034-description","data":{"id":"la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0034-description","text":"解放条件：エリアクエスト｢暗闇の宴、火花散らすチェイス｣クリア"}}
+{"id":"la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0036-description","data":{"id":"la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0036-description","text":"解放条件：メインクエスト3章クリア"}}
 {"id":"la-cd-exchange_booth_fixed_item_unlock-item-mini-game-chase-coin","data":{"id":"la-cd-exchange_booth_fixed_item_unlock-item-mini-game-chase-coin","text":"解放条件：エリアクエスト｢暗闇の宴、火花散らすチェイス｣クリア"}}
 {"id":"la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001","data":{"id":"la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001","text":"同名アイテム全交換で解放"}}
 {"id":"la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description","data":{"id":"la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description","text":"同名アイテムを全て交換すると解放できます"}}
@@ -91,6 +94,7 @@
 {"id":"la-locktestdesc-cd-quest-area-a01-02","data":{"id":"la-locktestdesc-cd-quest-area-a01-02","text":"メインクエストを進めることで解放できます"}}
 {"id":"la-locktestdesc-cd-quest-area-a01-03","data":{"id":"la-locktestdesc-cd-quest-area-a01-03","text":"メインクエストを進めることで解放できます"}}
 {"id":"la-music_lock_description-m0301","data":{"id":"la-music_lock_description-m0301","text":"解放条件：メインクエスト2章クリア"}}
+{"id":"la-music_lock_description-m0354","data":{"id":"la-music_lock_description-m0354","text":"解放条件：メインクエスト3章クリア"}}
 {"id":"la-quest-main-w1-01-03-unlock-description","data":{"id":"la-quest-main-w1-01-03-unlock-description","text":"クリアすることでホロメンを解放できます"}}
 {"id":"la-quest-main-w1-01-06-unlock-description","data":{"id":"la-quest-main-w1-01-06-unlock-description","text":"エリアクエスト｢只今、潜入調査中｣をクリアで解放できます"}}
 {"id":"la-quest-main-w1-01-12-unlock-description","data":{"id":"la-quest-main-w1-01-12-unlock-description","text":"エリアクエストやホロメンクエストに挑戦することで\nドリームランクを上げることができます"}}
