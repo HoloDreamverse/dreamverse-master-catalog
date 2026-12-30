@@ -219,17 +219,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-marathon_event-relay-005",
-     "title": "スポットライトイベント「冬空へつづく、白い息」開催！",
-     "type": 2,
-     "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/22b47bc13f2b3b6bb784bc81087983db3532fc5cb558b42a74bbdfdbaf6afc37/index.html",
-     "banner_asset_id": "img_banner_full_marathon_event-relay-005",
-     "start_time": 1797418800000,
-     "start_time_utc": "2026-12-16T11:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "新ミニゲーム「ぷかぷかファイト」開幕！",
      "type": 3,
@@ -337,6 +326,17 @@
      "banner_asset_id": "img_banner_full_update-info",
      "start_time": 1788919200000,
      "start_time_utc": "2026-09-09T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-update-chase",
+     "title": "新ミニゲーム「くらやみチェイス」開幕！",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/5a4ce122ef4f01606ad1f207122536c531ad9d2d3f8af7e21a9b4fa0eac17f04/index.html",
+     "banner_asset_id": "img_banner_full_minigame-chase-260828",
+     "start_time": 1787882400000,
+     "start_time_utc": "2026-08-28T02:00:00Z",
      "external_url": ""
     }
    ]
