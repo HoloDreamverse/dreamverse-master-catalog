@@ -10,6 +10,50 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-login_bonus-event-270101",
+     "title": "新春特別ログインボーナス開催！",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/92aaa59eeccb8e40c394e294e20f8d3acfd1a48ade5e25af25931f0fac638eaf/index.html",
+     "banner_asset_id": "img_banner_full_login-bonus-event-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-gacha-rockon-270101",
+     "title": "新春！1人★5確定ロックオンガチャ開催！",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/dac340861aeb253341ee4387c282fd933926bf1d5798e48fdce1e453f63c285a/index.html",
+     "banner_asset_id": "img_banner_full_gacha-rockon-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-music-campaign-270101",
+     "title": "新春楽曲追加キャンペーン開催！",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/34cdaff60be9b83401903ee707db4f05d560cb92c4d99c6ee9b8030d76965a88/index.html",
+     "banner_asset_id": "img_banner_full_info-music-campaign-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-shop-pack-new_year-270101",
+     "title": "新春を記念して期間限定パックが登場！",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/7b93b069acc69b904478fa7588aa24ca701ca640e6335d591ce38d62b38ad9ab/index.html",
+     "banner_asset_id": "img_banner_full_shop-pack-new-year-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gacha-pickup-261226",
      "title": "歌って踊って♪Dreaming Idolガチャ開催！",
      "type": 1,
@@ -293,50 +337,6 @@
      "banner_asset_id": "img_banner_full_area-a03",
      "start_time": 1790647200000,
      "start_time_utc": "2026-09-29T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260929",
-     "title": "Ver.1.2.0アップデートのお知らせ",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/6b4d959e20fe9e51329e72b967b84ca62d772e1a160f1c2a488fa4c3bd2807f7/index.html",
-     "banner_asset_id": "img_banner_full_update-area03",
-     "start_time": 1790647200000,
-     "start_time_utc": "2026-09-29T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260909",
-     "title": "Ver.1.1.1アップデートのお知らせ",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/b268c88d0db43d71dac10579d0259fce84d7c3ee8262609ddb1890ea22e4f971/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1788919200000,
-     "start_time_utc": "2026-09-09T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-chase",
-     "title": "新ミニゲーム「くらやみチェイス」開幕！",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/5a4ce122ef4f01606ad1f207122536c531ad9d2d3f8af7e21a9b4fa0eac17f04/index.html",
-     "banner_asset_id": "img_banner_full_minigame-chase-260828",
-     "start_time": 1787882400000,
-     "start_time_utc": "2026-08-28T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260828",
-     "title": "Ver.1.1.0アップデートのお知らせ",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/ad84906763a6cac08e06313119cdab9b6e87f65087b1859a137cbf12f407b353/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1787882400000,
-     "start_time_utc": "2026-08-28T02:00:00Z",
      "external_url": ""
     }
    ]
